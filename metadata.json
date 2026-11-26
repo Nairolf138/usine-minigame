@@ -1,0 +1,6 @@
+{
+  "name": "L'Usine — Istres 3D",
+  "description": "Visite 3D interactive et simulation de concert à L'Usine d'Istres (Plan A93_405 : Grande Salle 480 m², Scène 164,5 m², Café-Musique 173,5 m², Studios Niv. 00 & 01).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
